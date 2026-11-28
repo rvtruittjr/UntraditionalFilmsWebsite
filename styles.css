@@ -173,13 +173,15 @@ ol, ul { list-style: none; padding: 0; }
   justify-self: center;
 }
 .brand__mark {
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
   color: var(--accent);
-  border: 1px solid var(--accent);
-  padding: 0.32rem 0.38rem 0.28rem;
-  line-height: 1;
+  line-height: 0;
+}
+.brand__mark svg {
+  display: block;
+  height: 1.15rem;
+  width: auto;
 }
 .brand__name {
   font-family: var(--mono);

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Untraditional Films">
+<rect width="32" height="32" fill="#151514"/>
+  <rect x="1" y="10.5" width="3" height="11" fill="#F0522D"/>
+  <rect x="9" y="10.5" width="3" height="11" fill="#F0522D"/>
+  <rect x="1" y="18.5" width="11" height="3" fill="#F0522D"/>
+  <rect x="14" y="10.5" width="3" height="11" fill="#F0522D"/>
+  <rect x="14" y="10.5" width="17" height="3" fill="#F0522D"/>
+  <rect x="14" y="15" width="11" height="3" fill="#F0522D"/>
+</svg>
